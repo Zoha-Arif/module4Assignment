@@ -4,7 +4,7 @@ sportsDemo.py
 A self-contained SQLite demo for the LIKE/PLAY schema with example queries.
 
 Run:
-  python3 sportsDemo.py
+  python sportsDemo.py
 
 Outputs:
   - sports.db (SQLite database)
